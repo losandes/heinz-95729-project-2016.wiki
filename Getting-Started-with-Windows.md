@@ -25,3 +25,4 @@
 * Navigate to `[YOUR PATH HERE]\Heinz95729\build`
 * Install the build dependencies: `npm install`
 * Run the app: `grunt`
+* In a browser, navigate to http://localhost:5000/
