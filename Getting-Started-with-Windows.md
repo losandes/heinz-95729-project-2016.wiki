@@ -18,8 +18,8 @@
 10. Run Powershell as Administrator
 11. Navigate to the directory where "provision-2.ps1" is
 12. Execute the second provision script: `./provision-2`
-13. Answer Y(es) to install the default dnvm runtime
-12. Execute the third provision script: `./provision-3`
-13. Navigate to `/build`: `cd ../../`
-14. Install the build dependencies: `npm install`
-15. Run the app: `grunt`
+13. Execute the third provision script: `./provision-3`
+14. Answer Y(es) to install the default dnvm runtime
+15. Navigate to `/build`: `cd ../../`
+16. Install the build dependencies: `npm install`
+17. Run the app: `grunt`
