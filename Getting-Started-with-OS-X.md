@@ -6,5 +6,5 @@
 * When that's complete, run mongo: `mongod`
 * In a new tab, navigate to `/build`: `cd ../../`
 * Install the build dependencies: `npm install`
-8 Run the app: `grunt`
+* Run the app: `grunt`
 * In a browser, navigate to [http://localhost:5000/](http://localhost:5000/)
