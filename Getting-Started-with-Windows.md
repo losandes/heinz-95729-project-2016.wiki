@@ -21,8 +21,9 @@
 * Run Powershell as Administrator
 * Execute the third provision script: `./provision-3`
 * Answer Y(es) to install the default dnvm runtime
-* Open `cmder` from your start menu
-* Navigate to `[YOUR PATH HERE]\Heinz95729\build`
+* Open `cmder` from your start menu, and open 2 cmd tabs
+* In the first one, type `mongod`, to start mongo
+* In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\build`
 * Install the build dependencies: `npm install`
 * Run the app: `grunt`
 * In a browser, navigate to [http://localhost:5000/](http://localhost:5000/)
