@@ -10,10 +10,10 @@
 * Navigate to the provision scripts: `cd Heinz95729\build\provision\windows`
 * Review the `provision-*` scripts, and comment out any applications that you already have installed
 * Make sure your powershell execution policy allows running scripts
-      (a) `$currentPolicy = Get-ExecutionPolicy`
-      (b) `echo $currentPolicy`
-      (c) `Set-ExecutionPolicy RemoteSigned`
-      (d) When you're done with the rest of the steps in this tutorial, you can reset your execution policy (which is probably: restricted): `Set-ExecutionPolicy $currentPolicy`
+    * `$currentPolicy = Get-ExecutionPolicy`
+    * `echo $currentPolicy`
+    * `Set-ExecutionPolicy RemoteSigned`
+    * When you're done with the rest of the steps in this tutorial, you can reset your execution policy (which is probably: restricted): `Set-ExecutionPolicy $currentPolicy`
 * Execute the first provision script: `./provision-1`
 * Run Powershell as Administrator
 * Navigate to the directory where "provision-2.ps1" is
