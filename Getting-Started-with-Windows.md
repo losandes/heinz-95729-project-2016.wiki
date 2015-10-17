@@ -4,7 +4,7 @@
         * Choose to use a TrueType font in all Windows console
         * choose to "use Git from the Windows Command Prompt", otherwise the provision scripts will fail.
         * choose to use the Windows default console
-1. Navigate to a directory where you want to clone the project (i.e. `D:\`, `mkdir dev`, `cd dev`).
+1. In a console/powershell, navigate to a directory where you want to clone the project (i.e. `D:\`, `mkdir dev`, `cd dev`).
 2. Clone the repo: `git clone https://github.com/losandes/Heinz95729.git`
 3. Navigate to `/build/provision/windows`
 4. Review the `provision-*` scripts, and comment out any applications that you already have installed
@@ -23,3 +23,6 @@
 12. > ./provision-2
 13. Answer Y(es) to install the default dnvm runtime
 12. > ./provision-3
+13. Navigate to `/build`: `cd ../../`
+14. Install the build dependencies: `npm install`
+15. Run the app: `grunt`
