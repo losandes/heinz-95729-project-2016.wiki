@@ -21,6 +21,7 @@
 * Run Powershell as Administrator
 * Execute the third provision script: `./provision-3`
 * Answer Y(es) to install the default dnvm runtime
-* Navigate to `/build`: `cd ../../`
+* Open `cmder` from your start menu
+* Navigate to `[YOUR PATH HERE]\Heinz95729\build`
 * Install the build dependencies: `npm install`
 * Run the app: `grunt`
