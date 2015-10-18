@@ -24,7 +24,7 @@
 * Execute the third provision script: `./provision-3`
 * Open `cmder` from your start menu, and open 2 cmd tabs
 * In the first one, type `mongod`, to start mongo
-* In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\build`
+* In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\node\build`
 * Install the build dependencies: `npm install`
 * Run the app: `grunt`
 * In a browser, navigate to [http://localhost:3000/](http://localhost:3000/)
