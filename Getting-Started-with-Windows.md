@@ -26,5 +26,7 @@
 * In the first one, type `mongod`, to start mongo
 * In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\node\build`
 * Install the build dependencies: `npm install`
+* Install the app dependencies: `grunt install`
+* Seed the database: `grunt seed`
 * Run the app: `grunt`
 * In a browser, navigate to [http://localhost:3000/](http://localhost:3000/)
