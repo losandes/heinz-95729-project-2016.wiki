@@ -1,3 +1,5 @@
+> Only the node.js track is supported on OS X. If you want to run the .NET code, you'll need to follow the instructions for setting up Windows, too.
+
 * In your terminal, navigate to a directory where you want to clone the project (i.e. `cd ~/documents/`, `mkdir dev`, `cd dev`).
 * Clone the repo: `git clone https://github.com/losandes/Heinz95729.git`
 * Navigate to the osx provisioning: `cd /provision/osx`
