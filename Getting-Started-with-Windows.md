@@ -22,7 +22,6 @@
 * Execute the second provision script: `./provision-2`
 * Run Powershell as Administrator
 * Execute the third provision script: `./provision-3`
-* Answer Y(es) to install the default dnvm runtime
 * Open `cmder` from your start menu, and open 2 cmd tabs
 * In the first one, type `mongod`, to start mongo
 * In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\build`
