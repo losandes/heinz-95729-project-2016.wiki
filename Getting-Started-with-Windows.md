@@ -1,3 +1,5 @@
+> These instructions are for setting up the node.js project on Windows. To set up the .NET project, follow the videos and instructions provided in the course.
+
 * Install [Node.js](https://nodejs.org/en/)
 * Install [Git for Windows](https://git-for-windows.github.io/)
     * Choose the defaults EXCEPT: 
@@ -26,4 +28,4 @@
 * In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\build`
 * Install the build dependencies: `npm install`
 * Run the app: `grunt`
-* In a browser, navigate to [http://localhost:5000/](http://localhost:5000/)
+* In a browser, navigate to [http://localhost:3000/](http://localhost:3000/)
