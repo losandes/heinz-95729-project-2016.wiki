@@ -9,13 +9,13 @@
 * Run powershell as an Administrator (`Start`, type, "powershell", right-click, "run as administrator")
 * Navigate to a directory where you want to clone the project (i.e. `D:`, `mkdir dev`, `cd dev`).
 * Clone the repo: `git clone https://github.com/losandes/Heinz95729.git`
-* Navigate to the provision scripts: `cd Heinz95729\build\provision\windows`
-* Review the `provision-*` scripts, and comment out any applications that you already have installed
 * Make sure your powershell execution policy allows running scripts
     * `$currentPolicy = Get-ExecutionPolicy`
     * `echo $currentPolicy`
     * `Set-ExecutionPolicy RemoteSigned`
     * When you're done with the rest of the steps in this tutorial, you can reset your execution policy (which is probably: restricted): `Set-ExecutionPolicy $currentPolicy`
+* Navigate to the provision scripts: `cd Heinz95729\provision\windows`
+* Review the `provision-*` scripts, and comment out any applications that you already have installed
 * Execute the first provision script: `./provision-1`
 * Run Powershell as Administrator
 * Navigate to the directory where "provision-2.ps1" is
