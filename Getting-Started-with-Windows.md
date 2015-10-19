@@ -1,4 +1,4 @@
-> These instructions are for setting up the node.js project on Windows. To set up the .NET project, follow the videos and instructions provided in the course.
+## Setting up the Node.js App
 
 * Install [Node.js](https://nodejs.org/en/)
 * Install [Git for Windows](https://git-for-windows.github.io/)
@@ -30,3 +30,12 @@
 * Seed the database: `grunt seed`
 * Run the app: `grunt`
 * In a browser, navigate to [http://localhost:3000/](http://localhost:3000/)
+
+## Setting up the .NET App
+These instructions assume you already setup the Node.js app, and that you chose to install Visual Studio.
+
+* Download [couchbase 2.2.0 64 bit](http://packages.couchbase.com/releases/2.2.0/couchbase-server-community_2.2.0_x86_64.setup.exe) or [couchbase 2.2.0 32 bit](http://packages.couchbase.com/releases/2.2.0/couchbase-server-community_2.2.0_x86.setup.exe)
+* Download [Java JVM](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (i.e. SE Development kit 8)
+* Download [elasticsearch 1.0.1](https://www.elastic.co/downloads/past-releases/elasticsearch-1-0-1)
+* Download the [elasticsearch couchbase plugin](http://packages.couchbase.com.s3.amazonaws.com/releases/elastic-search-adapter/1.3.0/elasticsearch-transport-couchbase-1.3.0.zip)
+* Follow along with the video to install these packages
