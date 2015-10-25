@@ -7,9 +7,9 @@
 * [Windows Setup](https://github.com/losandes/Heinz95729/wiki/Getting-Started-with-Windows)
 * [Provisioning the .NET App](https://github.com/losandes/Heinz95729/wiki/Manually-Provisioning-the-.NET-App)
 
-## Week 1
+## Articles
 * [It Depends!](https://github.com/losandes/Heinz95729/wiki/It-Depends!)
 * [User Stories](https://github.com/losandes/Heinz95729/wiki/User-Stories)
 
-## Week 2
+## Exercises
 * [Exercise: JavaScript Modules](https://github.com/losandes/Heinz95729/wiki/Exercise:-JavaScript-Modules)
