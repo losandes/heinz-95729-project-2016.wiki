@@ -31,3 +31,5 @@
 * Seed the database: `grunt seed`
 * Run the app: `grunt`
 * In a browser, navigate to [http://localhost:3000/](http://localhost:3000/)
+
+Next: [Manually Provisioning the .NET App >>](https://github.com/losandes/Heinz95729/wiki/Manually-Provisioning-the-.NET-App)
