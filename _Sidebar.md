@@ -1,5 +1,6 @@
 ## The Course
 * [Course Overview](https://github.com/losandes/Heinz95729/wiki/Course-Overview)
+* [Discussion Boards](https://github.com/losandes/Heinz95729/wiki/Discussion-Board-Participation-Policy)
 
 ## Getting Started
 * [OS X Setup](https://github.com/losandes/Heinz95729/wiki/Getting-Started-with-OS-X)
