@@ -40,3 +40,13 @@ These instructions assume you already setup the Node.js app, and that you chose 
 * Download [elasticsearch 1.0.1](https://www.elastic.co/downloads/past-releases/elasticsearch-1-0-1)
 * Download the [elasticsearch couchbase plugin](http://packages.couchbase.com.s3.amazonaws.com/releases/elastic-search-adapter/1.3.0/elasticsearch-transport-couchbase-1.3.0.zip)
 * Follow along with the video to install these packages
+
+### Editing Your Hosts File
+To follow along with the videos in this course, and to run the app in the same manner in which I do in the videos, you need make a change to your hosts file:
+1. Navigate to `%windir%\System32\drivers\etc`
+2. Copy the "hosts" file to your desktop
+3. Open the "hosts" file on your desktop
+4. Paste the following line at the bottom: `127.0.0.1 heinz95729.local`
+5. Save
+6. Copy the "hosts" file from your desktop back to `%windir%\System32\drivers\etc`
+7. Provide administrator privileges to overwrite
