@@ -5,7 +5,7 @@ Building on the [last exercise](https://github.com/losandes/Heinz95729/wiki/Exer
 
 By converting the function into an IIFE, it will become immediately, and globally available. The IIFE is a pattern that takes advantage of stable, native JavaScript - no third-party libraries required.
 
-1. Wrap the function in round brackets `()`, and add another pair of round brackets immediately after the closing curly bracket, inside the other round brackets (i.e. `(function () {}())`). Set the value of this IIFE to a variable called `myIncrementor`.
+1. Wrap the function in round brackets `()`, and add another pair of round brackets immediately after the closing curly bracket, inside the other round brackets (i.e. `(function () {}())`). Set the output of this IIFE to a variable called `myIncrementor`.
 2. To validate that your code works, execute the following test:
 
 ```JavaScript
