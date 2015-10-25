@@ -1,7 +1,7 @@
 Building on the [last exercise](https://github.com/losandes/Heinz95729/wiki/Exercise:-JavaScript-Modules), try implementing the [Hilary Blueprints](https://github.com/Acatar/hilaryjs/wiki/Blueprint), and leveraging them to validate arguments.
 
 ### Blueprint Module Validation
-To get started,
+In this exercise, we will create a Blueprint that can be used to validate the signature of a given module.
 
 1. Create a [Blueprint](https://github.com/Acatar/hilaryjs/wiki/Blueprint) that expects an `incrementCounter` property to be a function, and a `resetCounter` to also be a function. Register this blueprint as a Hilary Module, named `IMyIncrementor`.
 2. Modify the Hilary Module that you created in the last exercise, adding `blueprint: 'IMyIncrementor'` to the definition.
@@ -32,7 +32,7 @@ Hilary.scope('myScope').resolve('IMyIncrementorFixture');
 ```
 
 ### Blueprint Argument Validation
-Given the following module:
+In this exercise, we will create a Blueprint that can be used to validate the signature of an argument that is passed to a given function. Given the following module:
 
 ```JavaScript
 Hilary.scope('myScope').register({
