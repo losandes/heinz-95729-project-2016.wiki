@@ -13,4 +13,5 @@
 * [User Stories](https://github.com/losandes/Heinz95729/wiki/User-Stories)
 
 ### Exercises
+* [Exercise: JavaScript Functions](https://github.com/losandes/Heinz95729/wiki/Exercise:-JavaScript-Functions)
 * [Exercise: JavaScript Modules](https://github.com/losandes/Heinz95729/wiki/Exercise:-JavaScript-Modules)
