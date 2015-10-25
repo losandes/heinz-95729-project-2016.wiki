@@ -1,16 +1,16 @@
-## The Course
+### The Course
 * [Course Overview](https://github.com/losandes/Heinz95729/wiki/Course-Overview)
 * [Team Project](https://github.com/losandes/Heinz95729/wiki/Team-Project)
 * [Discussion Boards](https://github.com/losandes/Heinz95729/wiki/Discussion-Board-Participation-Policy)
 
-## Getting Started
+### Getting Started
 * [OS X Setup](https://github.com/losandes/Heinz95729/wiki/Getting-Started-with-OS-X)
 * [Windows Setup](https://github.com/losandes/Heinz95729/wiki/Getting-Started-with-Windows)
 * [Provisioning the .NET App](https://github.com/losandes/Heinz95729/wiki/Manually-Provisioning-the-.NET-App)
 
-## Articles
+### Articles
 * [It Depends!](https://github.com/losandes/Heinz95729/wiki/It-Depends!)
 * [User Stories](https://github.com/losandes/Heinz95729/wiki/User-Stories)
 
-## Exercises
+### Exercises
 * [Exercise: JavaScript Modules](https://github.com/losandes/Heinz95729/wiki/Exercise:-JavaScript-Modules)
