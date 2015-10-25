@@ -6,3 +6,6 @@
 ## Week 1
 * [It Depends!](https://github.com/losandes/Heinz95729/wiki/It-Depends!)
 * [User Stories](https://github.com/losandes/Heinz95729/wiki/User-Stories)
+
+## Week 2
+* [Exercise: JavaScript Modules](https://github.com/losandes/Heinz95729/wiki/Exercise:-JavaScript-Modules)
