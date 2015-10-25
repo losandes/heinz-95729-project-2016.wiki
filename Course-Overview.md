@@ -77,7 +77,7 @@ I expect you to establish a professional relationship with each other, and with 
 * **Venture** and be resourceful. Back your statements with fact and research based evidence.
 * **Calculate** and be diplomatic: disagree respectfully; think about what you are saying; be concise and try not to waste other’s time.
 
-Also see the [Discussion Board Participation Policy]()
+Also see the [Discussion Board Participation Policy](https://github.com/losandes/Heinz95729/wiki/Discussion-Board-Participation-Policy)
 
 
 ## Cheating and Plagiarism
