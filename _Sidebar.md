@@ -1,5 +1,6 @@
 ## The Course
 * [Course Overview](https://github.com/losandes/Heinz95729/wiki/Course-Overview)
+* [Team Project](https://github.com/losandes/Heinz95729/wiki/Team-Project)
 * [Discussion Boards](https://github.com/losandes/Heinz95729/wiki/Discussion-Board-Participation-Policy)
 
 ## Getting Started
