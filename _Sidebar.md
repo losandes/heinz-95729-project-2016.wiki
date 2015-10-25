@@ -1,6 +1,7 @@
 ## Getting Started
 * [OS X Setup](https://github.com/losandes/Heinz95729/wiki/Getting-Started-with-OS-X)
 * [Windows Setup](https://github.com/losandes/Heinz95729/wiki/Getting-Started-with-Windows)
+* [Manually Provisioning the .NET App](https://github.com/losandes/Heinz95729/wiki/Manually-Provisioning-the-.NET-App)
 
 ## Week 1
 * [It Depends!](https://github.com/losandes/Heinz95729/wiki/It-Depends!)
