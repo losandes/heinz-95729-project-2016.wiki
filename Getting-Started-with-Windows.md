@@ -33,7 +33,7 @@
 * In a browser, navigate to [http://localhost:3000/](http://localhost:3000/)
 
 ## Manually Provisioning the .NET App
-These instructions assume you already setup the Node.js app, and that you chose to install Visual Studio. Links in each section take you to a companion video to aid in installation.
+These instructions assume you already setup the Node.js app, and that you chose to install Visual Studio. Time links (_n_ m _n_ s) in each section take you to a companion video to aid in installation.
 
 ### Install Couchbase
 > Make sure you install v 2.2.0. Newer versions will not work with our project, and may also not work with elasticsearch.
@@ -46,16 +46,16 @@ Download [couchbase 2.2.0 64 bit](http://packages.couchbase.com/releases/2.2.0/c
 3. Say yes to increase the number of ephemeral ports, if you are asked [1m0s](https://www.youtube.com/watch?v=IBQQf-83va8&t=1m0s)
 4. When you get to the "Configure Server" step: [1m12s](https://www.youtube.com/watch?v=IBQQf-83va8&t=1m12s)
     * Make changes to the file locations, if you wish
-    * Choose "Start a new cluster
-    * You can choose a smaller RAM quota if you want.
+    * Choose "Start a new cluster"
+    * You can choose a smaller RAM quota if you want
 5. When you get to the "Sample Buckets" step: [2m0s](https://www.youtube.com/watch?v=IBQQf-83va8&t=2m0s)
-    * It's up to you if you want to load them. I will not use them in class.
+    * It's up to you if you want to load them. They will not be used in this course.
 6. When you get to the "Create Default Bucket" step: [2m7s](https://www.youtube.com/watch?v=IBQQf-83va8&t=2m7s)
     * Set the Per Node RAM Quota to 100 MB
     * Enable Flush
 7. When you get to the "Secure this Server" step: [2m37s](https://www.youtube.com/watch?v=IBQQf-83va8&t=2m37s)
     * Make sure to keep track of your username and password - I will not help you recover it.
-    * It's probably easiest if you stick with `Administrator` and `password` as your username and password - *it will make working on the group project with one another much easier*
+    * It's probably easiest if you stick with `Administrator` and `password` as your username and password - **it will make working on the group project with one another much easier**
 
 #### Bucket Creation [3m2s](https://www.youtube.com/watch?v=IBQQf-83va8&t=3m2s)
 1. From the top menu, choose "Data Buckets"
@@ -92,9 +92,9 @@ Download [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/inde
 
 Download [elasticsearch 1.0.1](https://www.elastic.co/downloads/past-releases/elasticsearch-1-0-1)
 
-1. Unzip Elasticsearch
+1. Unzip Elasticsearch to a location that you want it to run from (i.e. `C:\dev-tools\`)
 2. Open a command prompt (windows+r, then type `cmd` and press enter)
-3. Navigate to the "bin" folder where you unzipped elasticsearch to (i.e. `cd C:\_install\elasticsearch-1.0.1\bin`)
+3. Navigate to the "bin" folder where you unzipped elasticsearch to (i.e. `cd C:\dev-tools\elasticsearch-1.0.1\bin`)
 4. Type `service install`
     * Keep this cmd window open - we're going to use it again in the next section
 5. Open Windows Services (windows+r, then type `services.msc` and press enter)
@@ -125,7 +125,7 @@ couchbase.maxConcurrentRequests: 1024
 #### Add the moviq bucket [14m35s](https://www.youtube.com/watch?v=IBQQf-83va8&t=14m35s)
 * Open Fiddler
 * Turn off capturing (bottom left corner)
-* Open the Composer tab
+* Open the "Composer" tab
 * Set the verb to `PUT`
 * Set the URI to `http://localhost:9200/moviq`
 * Set the headers (just below the URI)
@@ -139,16 +139,19 @@ Content-Length: 0
 * You should see a `200` response
 
 #### Setup the Couchbase Template [16m17s](https://www.youtube.com/watch?v=IBQQf-83va8&t=16m17s)
-* In the Composer tab
+* In the "Composer" tab
 * Set the verb to `PUT`
 * Set the URI to `http://localhost:9200/_template/couchbase`
 * The headers should match the headers from above.
-* In the Request Body, Add the following line, replacing the file path with the correct file path for your Couchbase plugin template: `<@INCLUDE *C:\elasticsearch\plugins\transport-couchbase\couchbase_template.json*@>`
+* In the Request Body, Add the following line, replacing the file path with the correct file path for your Couchbase plugin template:
+```
+<@INCLUDE *C:\dev-tools\elasticsearch-1.0.1\plugins\transport-couchbase\couchbase_template.json*@>
+```
 * Execute
 * You should see a `200` response
 
 #### Set the Cross-Data-Center-Replication (XDCR) Max Concurrent Replications in Couchbase [18m5s](https://www.youtube.com/watch?v=IBQQf-83va8&t=18m05s)
-* In the Composer tab
+* In the "Composer" tab
 * Set the verb to `POST`
 * Set the URI to `http://localhost:8091/internalSettings`
 * Set the headers (just below the URI)
@@ -162,7 +165,7 @@ Authorization: Basic [BASE64 AUTH HERE]
 * Base64 Encode your username and password
     * From the top menu, choose Tools, and then TextWizard
     * In the textarea at the top, type `Administrator:password` (or your username colon your password)
-    * Choose To Base64
+    * Choose "To Base64"
     * Copy the encoding
     * Paste it in place of [BASE64 AUTH HERE], in the Authorization header
     * (Alternatively, you can execute `btoa('Administrator:password')` in a Chrome Developer Tools Console)
@@ -186,6 +189,7 @@ Authorization: Basic [BASE64 AUTH HERE]
 
 ### Edit Your Hosts File
 To follow along with the videos in this course, and to run the app in the same manner in which I do in the videos, you need make a change to your hosts file:
+
 1. Navigate to `%windir%\System32\drivers\etc`
 2. Copy the "hosts" file to your desktop
 3. Open the "hosts" file on your desktop
