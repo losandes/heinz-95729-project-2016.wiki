@@ -3,7 +3,7 @@ Building on the [last exercise](https://github.com/losandes/Heinz95729/wiki/Exer
 ### Blueprint Module Validation
 To get started,
 
-1. Create a Blueprint that expects an `incrementCounter` property to be a function, and a `resetCounter` to also be a function. Register this blueprint as a Hilary Module, named `IMyIncrementor`.
+1. Create a [Blueprint](https://github.com/Acatar/hilaryjs/wiki/Blueprint) that expects an `incrementCounter` property to be a function, and a `resetCounter` to also be a function. Register this blueprint as a Hilary Module, named `IMyIncrementor`.
 2. Modify the Hilary Module that you created in the last exercise, adding `blueprint: 'IMyIncrementor'` to the definition.
 3. To see if you got right, execute this test:
 
