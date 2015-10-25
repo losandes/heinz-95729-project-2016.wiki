@@ -187,6 +187,20 @@ Authorization: Basic [BASE64 AUTH HERE]
     * In Advanced settings, set the XDCR Protocol to `Version 1`
 5. Follow along with the video to test your setup [22m19s](https://www.youtube.com/watch?v=IBQQf-83va8&t=22m19s)
 
+#### Add Data to your moviq Bucket [9m17s](https://www.youtube.com/watch?v=y4nLV3CObnI&t=9m17s)
+
+1. Open a command prompt (windows+r, then type `cmd` and press enter)
+2. Navigate to the Couchbase bin directory: `cd C:\Program Files\Couchbase\Server\bin`
+3. Restore the Couchbase database from this repo:
+```
+cbrestore "[THE PATH TO YOUR DATABASE BACKUP]" http://localhost:8091/ -u [YOUR USERNAME (default is Administrator)] -p [YOUR PASSWORD]
+```
+
+For instance:
+```
+cbrestore "D:\dev_git\Heinz95729\Moviq\App_Data\moviq-20141020" http://localhost:8091/ -u Administrator -p password
+```
+
 ### Edit Your Hosts File
 To follow along with the videos in this course, and to run the app in the same manner in which I do in the videos, you need make a change to your hosts file:
 
