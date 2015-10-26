@@ -14,15 +14,17 @@ Our book store has no shopping cart! We need a way for people to buy books, and 
 
 ## Deliverables
 
-**UserStories**: Your user stories are due Wednesday afternoon, the day after our requirements gathering session.
+**UserStories**: Your user stories are due the day after our requirements gathering session.
 
-**Design**: We’ll spend the following Tuesday’s class designing to the user stories. A high-level design document must be submitted by Wednesday afternoon, following our design session. The document must communicate your data design strategy, necessary UI components and server-side controllers and logic that will meet the client’s needs.
+**Design**: We’ll spend the following class designing to the user stories. A high-level design document must be submitted by the following class, following our design session. The document must communicate your data design strategy, necessary UI components and server-side controllers and logic that will meet the client’s needs.
 
 **Implementation**: Your code must be merged into a shared branch, and the location of that code must be submitted for review for grading. It must have unit or developer tests to prove that it’s working.
 
 **Presentation**: Each team will briefly present their approach and a working prototype.
 
 **Peer Evaluations**: Inner-team peer evaluations, based on the provided rubric, will be submitted after the presentation, and will be used as part of grading.
+
+**Negotiation**: Each team has one opportunity to re-negotiate your terms. There is no guarantee that I will accept your negotiation, and failure to succeed in your negotiation does not earn you a second chance to negotiate.
 
 ## Rubrics
 The following tables describe the criteria that will be used to grade the team project. The final rubric, for peer reviews, will be used by each of you to review your fellow team members at the end of the team project.
