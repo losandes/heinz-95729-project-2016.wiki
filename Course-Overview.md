@@ -2,11 +2,11 @@
 
 ## Course Description
 
-In this course, you will learn about software engineering design patterns, practices and principles (PPP). We will explore PPP through a contemporary web application, using C# and JavaScript.
+In this course, you will learn about software engineering design patterns, practices and principles (PPP). We will explore PPP through a contemporary web application, using C# and/or JavaScript.
 
-A base web application project will be provided: a simple book store. However, something is missing: the ability to purchase books. You will work in teams to add this functionality. We will work together to add the ability to purchase music from the store. As your final project, you will add the ability to purchase movies from the store.
+A base web application project will be provided: a simple book store. However, something is missing: the ability to purchase books. You will work in teams to add this functionality.
 
-In order to participate in this course, you need a laptop with a modern Windows Operating System, and you must bring your laptop to each class/recitation/lab.
+In order to participate in this course, you need a laptop with a modern Operating System, and you must bring your laptop to each class/recitation/lab.
 
 ## Topical Outline
 
