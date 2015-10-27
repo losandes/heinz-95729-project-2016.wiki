@@ -2,7 +2,7 @@
 
 ## Course Description
 
-In this course, you will learn about software engineering design patterns, practices and principles (PPP). We will explore PPP through a contemporary web application, using C# and/or JavaScript.
+In this course, you will learn about software engineering design patterns, practices and principles (PPP). We will explore PPP through a contemporary web application. There are two tracks for you to choose from: Node.js and .NET (C#).
 
 A base web application project will be provided: a simple book store. However, something is missing: the ability to purchase books. You will work in teams to add this functionality.
 
