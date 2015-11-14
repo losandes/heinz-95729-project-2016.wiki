@@ -28,6 +28,9 @@
 * In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\node\build`
 * Install the build dependencies: `npm install`
 * Install the app dependencies: `grunt install`
+    * If `grunt install` fails because it cannot find powershell, and you don't want to figure out how to get powershell to be available in your PATH, you can manually install the packages:
+        * Navigate to `/node/web` and run `npm install` from the command line
+        * Navigate to `/node/web/public/scripts/lib` and run `bower install` from the command line
 * Seed the database: `grunt seed`
 * Run the app: `grunt`
 * In a browser, navigate to [http://localhost:3000/](http://localhost:3000/)
