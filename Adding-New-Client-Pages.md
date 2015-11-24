@@ -1,6 +1,6 @@
 There are several steps you must follow, to add a new client side page. Following are the steps, with examples. Remember, the client js is in `/node/web/public/scripts`, and the templates are in `/node/web/views/templates`.
 
-1. Add a controller (make sure to return `$this`)
+Add a controller (make sure to return `$this`)
 
 ```JavaScript
 // route with `before` and `after` pipelines, using GidgetRoute
@@ -32,7 +32,7 @@ $this.get['/gidget/example'] = new GidgetRoute({
 });
 ```
 
-2. Add a model
+Add a model
 
 ```JavaScript
 Hilary.scope('heinz').register({
@@ -57,13 +57,13 @@ Hilary.scope('heinz').register({
 });
 ```
 
-3. Register the controller in the `composeRoutes` function of our bootstrapper: `/node/web/public/scripts/startup.js`
+Register the controller in the `composeRoutes` function of our bootstrapper: `/node/web/public/scripts/startup.js`
 
 ```JavaScript
 gidgetApp.registerModule(scope.resolve('exampleController'));
 ```
 
-4. Add a view to `/node/web/views/templates`
+Add a view to `/node/web/views/templates`
 
 ```HTML
 <!-- example.hbs -->
@@ -77,13 +77,13 @@ gidgetApp.registerModule(scope.resolve('exampleController'));
 </script>
 ```
 
-4. Register the partial in layout.hbs
+Register the partial in layout.hbs
 
 ```HTML
 {{> example}}
 ```
 
-5. Add scripts for each of the js files you just created
+Add scripts for each of the js files you just created
 
 ```HTML
 <script src="/scripts/controllers/exampleController.js"></script>
