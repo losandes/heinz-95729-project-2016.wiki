@@ -3,28 +3,31 @@ There are several steps you must follow, to add a new client side page. Followin
 1. Add a controller (make sure to return `$this`)
 
 ```JavaScript
-Hilary.scope('heinz').register({
-    name: 'exampleController',
-    dependencies: ['newGidgetModule', 'GidgetRoute', 'locale', 'viewEngine', 'MyModel'],
-    factory: function ($this, GidgetRoute, locale, viewEngine, MyModel) {
-        'use strict';
+// route with `before` and `after` pipelines, using GidgetRoute
+$this.get['/gidget/example'] = new GidgetRoute({
+    routeHandler: function () {
 
-        $this.get['/myroute'] = new GidgetRoute({
-            routeHandler: function (err, req) {
+        // you may need to use AJAX to connect with the server here
+        // check out the homeController search route for an example
 
-                // you may need to use AJAX to connect with the server here
-                // check out the homeController search route for an example
-                
-                viewEngine.setVM({
-                    // the id of your template goes here
-                    template: 't-example',
-                    // data from your model goes here
-                    data: new MyModel(/*data from ajax might go here*/)
-                });
+        viewEngine.setVM({
+            // the id of your template goes here
+            template: 't-empty',
+            // data from your model goes here (i.e. `new MyModel()`)
+            data: {
+                heading: locale.pages.home.empty.heading,
+                body: 'Route: "/gidget/example"'
+            },
+            after: function (vm) {
+                console.log('view model:', vm);
             }
         });
-
-        return $this;
+    },
+    before: function (err, req) {
+        console.log('before example 1 route:', req);
+    },
+    after: function (err, req) {
+        console.log('after example 1 route:', req);
     }
 });
 ```
