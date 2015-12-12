@@ -2,7 +2,7 @@
 
 > I find it's easiest to write the code for this exercise and then execute it in the Chrome console.
 
-The following code has a pretty serious problem. The counter variable is a global. It cannot be trusted because it can be effected by other code.
+The following code has a pretty serious problem. The counter variable is a global. It cannot be trusted because it can be affected by other code.
 
 ```JavaScript
 var counter = 0;
