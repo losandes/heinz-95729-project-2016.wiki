@@ -1,8 +1,10 @@
 There are several steps you must follow, to add a new client side page. Following are the steps, with examples. Remember, the client js is in [/node/web/public/scripts](/losandes/Heinz95729/tree/master/node/web/public/scripts), and the templates are in [/node/web/views/templates](/losandes/Heinz95729/tree/master/node/web/views/templates).
 
-First, let's add a controller. Take a look at the [exampleController](/losandes/Heinz95729/blob/master/node/web/public/scripts/controllers/exampleController.js), for an example. Below is a sample route that has before and after pipelines. 
+First, let's add a controller. Take a look at the [exampleController](/losandes/Heinz95729/blob/master/node/web/public/scripts/controllers/exampleController.js), for an example. 
 
 > ALWAYS remember to return `$this` in your controller factories! Otherwise your routes will NOT get registered.
+
+Below is a sample route that has before and after pipelines.
 
 ```JavaScript
 // route with `before` and `after` pipelines, using GidgetRoute
