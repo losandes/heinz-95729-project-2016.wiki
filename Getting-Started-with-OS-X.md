@@ -8,9 +8,10 @@
 * When that's complete, run mongo: `mongod`
 * In a new tab, navigate to the build directory: `cd ../../node/build`
 * Install the build dependencies: `npm install`
+* Checkout what grunt can do: `grunt` or `grunt help`
 * Install the app dependencies: `grunt install`
 * Seed the database: `grunt seed`
-* Run the app: `grunt`
+* Run the app: `grunt start`
 * In a browser, navigate to [http://localhost:3000/](http://localhost:3000/)
 
 ## Optional Installs
