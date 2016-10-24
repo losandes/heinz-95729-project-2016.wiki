@@ -5,7 +5,7 @@ Add a controller (make sure to return `$this`)
 ```JavaScript
 // route with `before` and `after` pipelines, using GidgetRoute
 $this.get['/gidget/example'] = new GidgetRoute({
-    routeHandler: function () {
+    routeHandler: function (err, req) {
 
         // you may need to use AJAX to connect with the server here
         // check out the homeController search route for an example
