@@ -105,7 +105,7 @@ Add a view to [the templates folder](/losandes/Heinz95729/tree/master/node/web/v
 </script>
 ```
 
-Register the partial in [layout.hbs]((/losandes/Heinz95729/tree/master/node/web/views/layout.hbs).
+Register the partial in [layout.hbs](/losandes/Heinz95729/tree/master/node/web/views/layout.hbs).
 
 ```HTML
 {{> example}}
