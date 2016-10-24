@@ -5,6 +5,9 @@ Add a controller (make sure to return `$this`)
 ```JavaScript
 // route with `before` and `after` pipelines, using GidgetRoute
 $this.get['/gidget/example'] = new GidgetRoute({
+    before: function (err, req) {
+        console.log('before example 1 route:', req);
+    },
     routeHandler: function (err, req) {
 
         // you may need to use AJAX to connect with the server here
@@ -22,9 +25,6 @@ $this.get['/gidget/example'] = new GidgetRoute({
                 console.log('view model:', vm);
             }
         });
-    },
-    before: function (err, req) {
-        console.log('before example 1 route:', req);
     },
     after: function (err, req) {
         console.log('after example 1 route:', req);
