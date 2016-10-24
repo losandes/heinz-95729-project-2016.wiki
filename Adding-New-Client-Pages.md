@@ -1,6 +1,8 @@
-There are several steps you must follow, to add a new client side page. Following are the steps, with examples. Remember, the client js is in `/node/web/public/scripts`, and the templates are in `/node/web/views/templates`.
+There are several steps you must follow, to add a new client side page. Following are the steps, with examples. Remember, the client js is in [/node/web/public/scripts](/losandes/Heinz95729/tree/master/node/web/public/scripts), and the templates are in [/node/web/views/templates](/losandes/Heinz95729/tree/master/node/web/views/templates).
 
-Add a controller (make sure to return `$this`)
+First, let's add a controller. Take a look at the [exampleController](/losandes/Heinz95729/blob/master/node/web/public/scripts/controllers/exampleController.js), for an example. Below is a sample route that has before and after pipelines. 
+
+> ALWAYS remember to return `$this` in your controller factories! Otherwise your routes will NOT get registered.
 
 ```JavaScript
 // route with `before` and `after` pipelines, using GidgetRoute
@@ -30,6 +32,30 @@ $this.get['/gidget/example'] = new GidgetRoute({
         console.log('after example 1 route:', req);
     }
 });
+```
+
+If you don't need `before` and `after` pipelines, you can opt to set the value of the `routeHandler` as the value of the route:
+
+```JavaScript
+// route with `before` and `after` pipelines, using GidgetRoute
+$this.get['/gidget/example'] = function (err, req) {
+
+    // you may need to use AJAX to connect with the server here
+    // check out the homeController search route for an example
+
+    viewEngine.setVM({
+        // the id of your template goes here
+        template: 't-empty',
+        // data from your model goes here (i.e. `new MyModel()`)
+        data: {
+            heading: locale.pages.home.empty.heading,
+            body: 'Route: "/gidget/example"'
+        },
+        after: function (vm) {
+            console.log('view model:', vm);
+        }
+    });
+};
 ```
 
 Add a model
