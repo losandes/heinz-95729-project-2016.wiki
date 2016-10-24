@@ -60,7 +60,7 @@ $this.get['/gidget/example'] = function (err, req) {
 };
 ```
 
-Add a model
+Now, let's add a model. You can look in the [models directory](/losandes/Heinz95729/tree/master/node/web/public/scripts/models) for examples.
 
 ```JavaScript
 Hilary.scope('heinz').register({
@@ -85,13 +85,13 @@ Hilary.scope('heinz').register({
 });
 ```
 
-Register the controller in the `composeRoutes` function of our bootstrapper: `/node/web/public/scripts/startup.js`
+Register the controller in the `composeRoutes` function of our [bootstrapper](/losandes/Heinz95729/tree/master/node/web/public/scripts/startup.js).
 
 ```JavaScript
 gidgetApp.registerModule(scope.resolve('exampleController'));
 ```
 
-Add a view to `/node/web/views/templates`
+Add a view to [the templates folder](/losandes/Heinz95729/tree/master/node/web/views/templates)
 
 ```HTML
 <!-- example.hbs -->
@@ -105,13 +105,13 @@ Add a view to `/node/web/views/templates`
 </script>
 ```
 
-Register the partial in layout.hbs
+Register the partial in [layout.hbs]((/losandes/Heinz95729/tree/master/node/web/views/layout.hbs).
 
 ```HTML
 {{> example}}
 ```
 
-Add scripts for each of the js files you just created
+And add scripts for each of the js files you just created
 
 ```HTML
 <script src="/scripts/controllers/exampleController.js"></script>
