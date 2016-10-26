@@ -6,7 +6,7 @@
 * Review the `provision.sh` script, and comment out any applications that you already have installed
 * Execute the provision script: `sh provision-osx.sh`
 * When that's complete, run mongo: `mongod`
-* In a new tab, navigate to the build directory: `cd ../../node/build`
+* In a new tab, navigate to the build directory: `cd ../../node`
 * Install the build dependencies: `npm install`
 * Install the app dependencies: `grunt install`
 * Seed the database: `grunt seed`

@@ -25,7 +25,7 @@
 * Install [Mongo Management Studio](http://www.litixsoft.de/english/download/)
 * Open `cmder` from your start menu, and open 2 cmd tabs
 * In the first one, type `mongod`, to start mongo
-* In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\node\build`
+* In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\node`
 * Install the build dependencies: `npm install`
 * Install the app dependencies: `grunt install`
     * If `grunt install` fails because it cannot find powershell, and you don't want to figure out how to get powershell to be available in your PATH, you can manually install the packages:
