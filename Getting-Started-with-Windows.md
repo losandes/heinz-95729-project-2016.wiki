@@ -27,12 +27,13 @@
 * In the first one, type `mongod`, to start mongo
 * In the second one, navigate to `[YOUR PATH HERE]\Heinz95729\node`
 * Install the build dependencies: `npm install`
+* Check out what grunt can do: `grunt` or `grunt help`
 * Install the app dependencies: `grunt install`
     * If `grunt install` fails because it cannot find powershell, and you don't want to figure out how to get powershell to be available in your PATH, you can manually install the packages:
         * Navigate to `/node/web` and run `npm install` from the command line
         * Navigate to `/node/web/public/scripts/lib` and run `bower install` from the command line
 * Seed the database: `grunt seed`
-* Run the app: `grunt`
+* Run the app: `grunt start`
 * In a browser, navigate to [http://localhost:3000/](http://localhost:3000/)
 
 Next: [Manually Provisioning the .NET App >>](https://github.com/losandes/Heinz95729/wiki/Manually-Provisioning-the-.NET-App)
